@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The reels checklist · 5 problems most reels have, and the fix</title>
+<meta name="description" content="The 5 problems most Instagram reels have, a 1-minute test for each, real before and after examples, a self-audit table you can copy, and a free starter prompt for the paper wireframe edit. Free guide by @vibha.in.progress.">
+<meta property="og:title" content="The reels checklist">
+<meta property="og:description" content="5 problems most reels have, a test for each, the fix, and a free starter prompt for the paper wireframe look.">
+<meta name="theme-color" content="#F1F0EB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#F1F0EB; --card:#FBFBF8; --ink:#111111; --line:#2A2A2A; --ghost:#C2C2BC; --soft:#55554F; --lemon:#EEF700; --olive:#4F5A00; --rule:#DEDDD6; --red:#C8200F; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:500 17px/1.6 'Montserrat',system-ui,sans-serif; -webkit-font-smoothing:antialiased;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  .wrap { max-width:760px; margin:0 auto; padding:0 20px; }
+  a { color:var(--ink); }
+  .hl { background:linear-gradient(transparent 58%, var(--lemon) 58%, var(--lemon) 92%, transparent 92%); padding:0 .08em; }
+  .ghost-line .w { color:var(--ghost); transition:color .18s ease; }
+  .ghost-line.on .w { color:inherit; }
+
+  /* header */
+  header { padding:44px 0 10px; display:grid; grid-template-columns:1fr 150px; gap:18px; align-items:center; }
+  .kicker { display:inline-block; border:1.5px solid var(--line); background:var(--card); font-weight:800; font-size:12px; letter-spacing:.08em; text-transform:uppercase; padding:6px 11px; border-radius:999px; }
+  .kicker i { font-style:normal; display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--lemon); box-shadow:0 0 0 1.5px var(--line); margin-right:7px; vertical-align:1px; }
+  h1 { font-weight:900; font-size:clamp(44px,11vw,82px); line-height:.94; letter-spacing:-.04em; margin:16px 0 14px; }
+  .lede { font-size:18px; color:var(--soft); margin:0; max-width:30em; }
+  .hero-phone svg { width:100%; height:auto; display:block; }
+  .draw path, .draw rect, .draw line, .draw circle, .draw polyline { stroke-dasharray:1; stroke-dashoffset:1; }
+  .draw.go path, .draw.go rect, .draw.go line, .draw.go circle, .draw.go polyline { animation:ink .6s ease-out forwards; animation-delay:calc(var(--d,0) * .14s); }
+  @keyframes ink { to { stroke-dashoffset:0; } }
+  .draw .fill { opacity:0; }
+  .draw.go .fill { animation:pop .35s ease-out forwards; animation-delay:calc(var(--d,0) * .14s); }
+  @keyframes pop { from { opacity:0; transform:scale(.9); } to { opacity:1; transform:scale(1); } }
+
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:26px 0 6px; }
+  .stat { background:var(--card); border:1.5px solid var(--line); border-radius:14px; padding:14px 8px; text-align:center; box-shadow:0 8px 24px rgba(0,0,0,.06); }
+  .stat b { display:block; font-weight:900; font-size:28px; line-height:1; letter-spacing:-.03em; }
+  .stat span { font-size:12.5px; color:var(--soft); font-weight:600; line-height:1.3; display:block; margin-top:6px; }
+
+  .intro p { max-width:36em; }
+  .how { background:var(--card); border:1.5px dashed var(--line); border-radius:14px; padding:16px 18px; margin:22px 0; }
+  .how b { display:block; font-weight:800; margin-bottom:4px; }
+  .how ol { margin:6px 0 0; padding-left:22px; }
+  .how li { margin:4px 0; }
+
+  h2 { font-weight:900; font-size:clamp(32px,7vw,48px); line-height:1.0; letter-spacing:-.035em; margin:70px 0 8px; }
+  h2 small { display:block; font-weight:700; font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:var(--olive); margin-bottom:10px; }
+  h3 { font-weight:800; font-size:21px; letter-spacing:-.01em; margin:0; line-height:1.2; }
+  h4 { font-weight:800; font-size:14px; letter-spacing:.08em; text-transform:uppercase; margin:20px 0 8px; color:var(--soft); }
+  p { margin:10px 0; }
+  .muted { color:var(--soft); }
+
+  /* check cards */
+  .check { background:var(--card); border:1.5px solid var(--line); border-radius:18px; padding:20px 18px 18px; margin:22px 0; box-shadow:0 8px 24px rgba(0,0,0,.06); }
+  .check-head { display:flex; gap:14px; align-items:center; margin-bottom:12px; }
+  .num { flex:0 0 auto; width:46px; height:46px; border-radius:12px; border:1.5px solid var(--line); display:grid; place-items:center; font-weight:900; font-size:22px; background:var(--lemon); }
+  .check-head svg { flex:0 0 auto; width:40px; height:40px; margin-left:auto; }
+  .test { display:flex; gap:12px; align-items:flex-start; border:1.5px solid var(--line); border-radius:12px; padding:12px 14px; margin:10px 0 14px; background:#fff; }
+  .test .box { flex:0 0 auto; width:22px; height:22px; border:1.5px solid var(--line); border-radius:6px; margin-top:2px; }
+  .test b { display:block; font-size:12px; letter-spacing:.1em; text-transform:uppercase; font-weight:800; color:var(--olive); }
+  .vs { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:12px 0; }
+  .vs > div { border-radius:12px; padding:12px 14px; font-size:15.5px; line-height:1.45; }
+  .vs small { display:block; font-weight:800; font-size:11px; letter-spacing:.1em; text-transform:uppercase; margin-bottom:6px; }
+  .vs .weak { background:#ECEBE5; color:#8A8A83; border:1.5px dashed #B9B9B2; }
+  .vs .strong { background:#fff; border:1.5px solid var(--line); }
+  .vs .strong small { color:var(--olive); }
+  .fix { border-left:4px solid var(--lemon); padding:2px 0 2px 14px; margin:14px 0 4px; }
+  .fix > b:first-child { display:block; font-size:12px; letter-spacing:.1em; text-transform:uppercase; font-weight:800; color:var(--olive); }
+  ul.tidy { padding-left:20px; margin:8px 0; }
+  ul.tidy li { margin:5px 0; }
+  .fact { background:var(--ink); color:#F4F4EE; border-radius:12px; padding:14px 16px; margin:14px 0; font-size:15.5px; }
+  .fact b { color:var(--lemon); }
+  .fact a { color:#F4F4EE; }
+
+  /* copy blocks */
+  .copyblock { position:relative; background:#fff; border:1.5px solid var(--line); border-radius:12px; padding:42px 14px 14px; margin:12px 0; font:500 15px/1.6 'Montserrat',sans-serif; white-space:pre-wrap; overflow-wrap:anywhere; }
+  .copyblock::before { content:attr(data-label); position:absolute; left:14px; right:96px; top:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-weight:800; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--soft); }
+  .copyblock.dark { background:#161616; color:#F2F2EC; border-color:#161616; font:500 14.5px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace; }
+  .copyblock.dark::before { color:var(--lemon); font-family:'Montserrat',sans-serif; }
+  .copy { position:absolute; right:8px; top:7px; border:1.5px solid var(--line); border-radius:999px; background:var(--lemon); color:var(--ink); font:800 13px/1 'Montserrat',sans-serif; padding:8px 13px; cursor:pointer; }
+  .copyblock.dark .copy { border-color:var(--lemon); }
+  .copy:active { transform:translateY(1px); }
+
+  /* audit table */
+  .audit { width:100%; border-collapse:separate; border-spacing:0; background:var(--card); border:1.5px solid var(--line); border-radius:14px; overflow:hidden; margin:14px 0 8px; font-size:14.5px; }
+  .audit th, .audit td { padding:10px 8px; border-bottom:1px solid var(--rule); vertical-align:middle; text-align:left; }
+  .audit thead th { background:var(--ink); color:#fff; font-weight:800; font-size:12px; letter-spacing:.06em; text-transform:uppercase; }
+  .audit thead th.r { text-align:center; width:52px; }
+  .audit tr:last-child td { border-bottom:0; }
+  .audit td b { display:block; font-weight:800; font-size:14.5px; }
+  .audit td span { color:var(--soft); font-size:13px; line-height:1.35; display:block; }
+  .audit td.cell { text-align:center; padding:6px 4px; }
+  .tick { width:40px; height:40px; border-radius:10px; border:1.5px dashed #9E9E97; background:#fff; font:900 18px/1 'Montserrat',sans-serif; cursor:pointer; color:var(--ink); }
+  .tick[data-v="yes"] { background:var(--lemon); border:1.5px solid var(--line); }
+  .tick[data-v="no"] { background:#ECEBE5; border:1.5px solid #9E9E97; color:#8A8A83; }
+  .score { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; margin:10px 0 0; }
+  .score p { margin:0; font-weight:700; }
+  .btn-line { border:1.5px solid var(--line); background:var(--card); border-radius:999px; font:800 14px/1 'Montserrat',sans-serif; padding:11px 16px; cursor:pointer; color:var(--ink); }
+
+  /* starter */
+  .recipe { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:18px 0; }
+  .ing { background:var(--card); border:1.5px solid var(--line); border-radius:14px; padding:14px; }
+  .ing svg { display:block; width:100%; height:86px; margin-bottom:10px; background:#F1F0EB; border-radius:9px; }
+  .ing b { display:block; font-weight:800; font-size:16px; }
+  .ing span { font-size:14.5px; color:var(--soft); line-height:1.45; display:block; margin-top:3px; }
+  .saydraw { display:grid; gap:8px; margin:14px 0; }
+  .saydraw div { display:grid; grid-template-columns:1fr 1fr; background:var(--card); border:1.5px solid var(--line); border-radius:12px; overflow:hidden; font-size:15px; }
+  .saydraw p { margin:0; padding:10px 12px; line-height:1.4; }
+  .saydraw p:first-child { border-right:1.5px dashed #B9B9B2; font-weight:700; }
+  .saydraw small { display:block; font-weight:800; font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--soft); margin-bottom:3px; }
+
+  .demo { background:var(--paper); border:1.5px solid var(--line); border-radius:18px; margin:18px auto; max-width:330px; aspect-ratio:9/16; position:relative; overflow:hidden; box-shadow:0 8px 24px rgba(0,0,0,.08); }
+  .demo svg { position:absolute; left:50%; top:13%; width:48%; transform:translateX(-50%); }
+  .demo .cap { position:absolute; left:8%; right:8%; top:66%; text-align:center; }
+  .demo .lead { font-weight:500; font-size:15px; letter-spacing:-.01em; }
+  .demo .pay { font-weight:900; font-size:30px; line-height:1; letter-spacing:-.04em; margin-top:4px; }
+  .demo .w { color:var(--ghost); transition:color .12s; }
+  .demo .w.on { color:var(--ink); }
+  .demo .pay .hl2 { background-image:linear-gradient(var(--lemon),var(--lemon)); background-repeat:no-repeat; background-position:0 82%; background-size:0% 38%; transition:background-size .35s ease-out; }
+  .demo .pay .hl2.on { background-size:100% 38%; }
+  .demo .replay { position:absolute; right:10px; bottom:10px; }
+  .demo-cap { text-align:center; font-size:14px; color:var(--soft); margin-top:-4px; }
+
+  /* the note */
+  .note-wrap { margin:80px 0 24px; padding:0 4px; }
+  .note { background:#FFFEF9; border-radius:6px; padding:30px 24px 26px; box-shadow:0 1px 0 rgba(0,0,0,.04), 0 14px 34px rgba(60,50,20,.14); position:relative;
+    background-image:repeating-linear-gradient(transparent 0 33px, rgba(120,140,170,.18) 33px 34px); background-position:0 22px; font-family:'Patrick Hand','Comic Neue',system-ui,sans-serif; font-size:22px; line-height:34px; color:#24211C; }
+  .note::before { content:""; position:absolute; top:-12px; left:50%; width:110px; height:26px; transform:translateX(-50%); background:rgba(238,247,0,.55); border:1px solid rgba(0,0,0,.06); }
+  .note p { margin:0 0 17px; max-width:none; }
+  .note .x { display:inline-block; border:1.5px dashed #9AA000; background:rgba(238,247,0,.45); padding:0 6px; line-height:28px; border-radius:4px; }
+  .note .sign { margin-top:6px; }
+  .note .quiet { display:inline-block; margin-top:8px; font:700 15px/1 'Montserrat',sans-serif; color:var(--ink); text-decoration:none; border:1.5px solid var(--line); border-radius:999px; padding:12px 18px; background:#fff; }
+  .note .quiet:hover { background:var(--lemon); }
+
+  footer { padding:30px 0 60px; font-size:13.5px; color:var(--soft); line-height:1.55; }
+  footer a { color:var(--ink); }
+
+  @media (max-width:640px) {
+    body { font-size:16.5px; }
+    header { grid-template-columns:1fr; padding-top:30px; }
+    .hero-phone { order:-1; width:84px; margin:0 0 -2px; }
+    header .kicker { margin-top:4px; }
+    .stats { grid-template-columns:repeat(2,1fr); }
+    .vs, .recipe { grid-template-columns:1fr; }
+    .saydraw div { grid-template-columns:1fr; }
+    .saydraw p:first-child { border-right:0; border-bottom:1.5px dashed #B9B9B2; }
+    .check { padding:18px 15px 16px; }
+    .note { padding:28px 18px 22px; font-size:21px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .draw path, .draw rect, .draw line, .draw circle, .draw polyline { stroke-dasharray:none; stroke-dashoffset:0; animation:none !important; }
+    .draw .fill { opacity:1; animation:none !important; }
+    .ghost-line .w { color:inherit; transition:none; }
+  }
+  @media print { .copy, .btn-line, .replay { display:none; } body { background:#fff; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div>
+    <span class="kicker"><i></i>Free checklist · from my reel</span>
+    <h1 class="ghost-line">The <span class="hl">reels</span> checklist</h1>
+    <p class="lede">The 5 problems most reels have. A 1-minute test for each, real before and after examples, and the fix. Plus a free starter for the paper wireframe look.</p>
+  </div>
+  <div class="hero-phone" aria-hidden="true">
+    <svg class="draw" viewBox="0 0 180 330" fill="none" stroke="#2A2A2A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="6" y="6" width="168" height="318" rx="26" fill="#FBFBF8" pathLength="1" style="--d:0"/>
+      <line x1="70" y1="22" x2="110" y2="22" pathLength="1" style="--d:1"/>
+      <rect x="22" y="42" width="136" height="168" rx="12" pathLength="1" style="--d:2"/>
+      <polyline points="80,108 80,144 110,126 80,108" pathLength="1" style="--d:3"/>
+      <rect class="fill" x="30" y="50" width="34" height="16" rx="8" fill="#EEF700" stroke="#2A2A2A" stroke-width="1.6" style="--d:4"/>
+      <line x1="22" y1="228" x2="140" y2="228" pathLength="1" style="--d:5"/>
+      <line x1="22" y1="246" x2="118" y2="246" pathLength="1" style="--d:6"/>
+      <line x1="22" y1="264" x2="96" y2="264" pathLength="1" style="--d:7" stroke="#BDBDB6"/>
+      <circle cx="150" cy="292" r="10" pathLength="1" style="--d:8"/>
+      <line x1="22" y1="292" x2="74" y2="292" pathLength="1" style="--d:8" stroke="#BDBDB6"/>
+    </svg>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>5</b><span>checks</span></div>
+  <div class="stat"><b>10 min</b><span>to audit 3 reels</span></div>
+  <div class="stat"><b>1</b><span>afternoon to fix them</span></div>
+  <div class="stat"><b>0</b><span>new gear needed</span></div>
+</div>
+
+<section class="intro">
+  <p>Hey! 👋 You commented REELS, so here's the checklist I promised.</p>
+  <p>In the reel I said most reels have the same four or five problems. These are the five I see the most. None of them need a better camera, because they're all about words you already write: what you say first, what you put in the caption, and how you reply.</p>
+  <div class="how">
+    <b>How to use this page</b>
+    <ol>
+      <li>Open your last 3 reels.</li>
+      <li>Run each of the 5 tests below. Each one takes about a minute.</li>
+      <li>Tick the boxes in the <a href="#audit">self-audit table</a> at the end. Fix the ones you miss, one at a time.</li>
+    </ol>
+  </div>
+</section>
+
+<h2 class="ghost-line"><small>Part 1</small>The 5 checks</h2>
+
+<!-- CHECK 1 -->
+<article class="check" id="c1">
+  <div class="check-head">
+    <span class="num">1</span>
+    <h3>The first two seconds</h3>
+    <svg viewBox="0 0 40 40" fill="none" stroke="#2A2A2A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="20" cy="22" r="13"/><line x1="20" y1="22" x2="20" y2="14"/><line x1="16" y1="5" x2="24" y2="5"/></svg>
+  </div>
+  <p>Before anyone decides to stay, they see about two seconds of your reel. That's your whole first impression.</p>
+  <div class="test"><span class="box"></span><div><b>Check yours</b>Play your reel and pause at 0:02. Could a stranger tell what they'll get from watching? If all they've seen is a hello, it's a miss.</div></div>
+  <div class="vs">
+    <div class="weak"><small>Weak opener</small>"Hey guys, so today I wanted to talk about something…"</div>
+    <div class="strong"><small>Strong opener</small>"3 caption fixes that help your bakery's reels show up on Google."</div>
+    <div class="weak"><small>Weak opener</small>"So a lot of you have been asking me about pricing…"</div>
+    <div class="strong"><small>Strong opener</small>"3 ways to price your first client, and the one I'd pick."</div>
+  </div>
+  <div class="fix"><b>The fix</b>
+    <p>Open on one of these three things, and say it in your first breath:</p>
+    <ul class="tidy">
+      <li><b>The result.</b> Show the finished thing first, then how you got there.</li>
+      <li><b>The number.</b> 3 ways, 5 mistakes, 1 setting. A number tells people how long this will take.</li>
+      <li><b>What they'll learn.</b> Say it plainly. "How to…" is fine. Clear beats clever.</li>
+    </ul>
+    <p>Put the same line on screen as text too, so people watching on mute get it. Then cut everything before it. Your hello can come later, or not at all.</p>
+  </div>
+  <div class="copyblock" data-label="8 openers to fill in"><button class="copy">Copy</button>This is the [thing] I made with [tool or method]. Here's how.
+
+3 [mistakes / ways / settings] that [result they want].
+
+If you [do this common thing], stop. Do this instead.
+
+Here's what [result] looks like after [time].
+
+The one [setting / line / step] that [result].
+
+How to [result] without [thing they hate].
+
+I tried [thing] for [time]. Here's what happened.
+
+Your [thing] is [problem] because of this one [thing].</div>
+</article>
+
+<!-- CHECK 2 -->
+<article class="check" id="c2">
+  <div class="check-head">
+    <span class="num">2</span>
+    <h3>One idea per reel</h3>
+    <svg viewBox="0 0 40 40" fill="none" stroke="#2A2A2A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="8" width="28" height="24" rx="5"/><circle cx="20" cy="20" r="4" fill="#EEF700"/></svg>
+  </div>
+  <p>A reel with nine tips feels generous when you make it. For the person watching, it's a lot to hold, and none of the nine sticks.</p>
+  <div class="test"><span class="box"></span><div><b>Check yours</b>Finish this sentence for your reel: "This reel shows you how to ____." If you need an "and" to finish it, it's two reels (or nine).</div></div>
+  <div class="vs">
+    <div class="weak"><small>One reel, nine tips</small>"9 Instagram tips: hooks, captions, hashtags, posting time, replies, covers, music, length, and collabs."</div>
+    <div class="strong"><small>One idea per reel</small>Reel 1: "Your first two seconds." Reel 2: "Your caption's first line." Reel 3: "Reply the same day." …and six more reels to come.</div>
+  </div>
+  <div class="fix"><b>The fix</b>
+    <p>Take your next list reel and split it. Each tip gets its own reel with its own opener. You go from one post to a week of posts, and each one is easier to film because you only have to say one thing well.</p>
+    <p>A list is fine when the list is the idea, like this checklist. Then the reel is about one thing ("the checklist") and the list lives in the caption or the freebie.</p>
+  </div>
+</article>
+
+<!-- CHECK 3 -->
+<article class="check" id="c3">
+  <div class="check-head">
+    <span class="num">3</span>
+    <h3>Reply to comments the same day</h3>
+    <svg viewBox="0 0 40 40" fill="none" stroke="#2A2A2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10h28v16H17l-7 6v-6H6z"/><line x1="12" y1="16" x2="28" y2="16"/><line x1="12" y1="21" x2="22" y2="21"/></svg>
+  </div>
+  <p>Someone took the time to type to you. If they hear nothing for a month, they don't comment next time. And the next person who reads the comments can see nobody's home.</p>
+  <div class="test"><span class="box"></span><div><b>Check yours</b>Open your last 3 posts. Is there any real comment (a question, an opinion, a story) that's older than a day with no reply from you?</div></div>
+  <div class="vs">
+    <div class="weak"><small>Weak reply</small>"🙏"</div>
+    <div class="strong"><small>Strong reply</small>"Thank you! Which one are you fixing first, the opener or the caption?"</div>
+  </div>
+  <div class="fix"><b>The fix</b>
+    <ul class="tidy">
+      <li>Put a 15-minute slot in your calendar for the evening of every posting day. Reply to every real comment.</li>
+      <li>Reply with a sentence, not just an emoji. Ask one small question back when it fits.</li>
+      <li>If a question needs a long answer, that's your next reel. Reply "Great question, I'm making a reel on this" and then do it.</li>
+    </ul>
+  </div>
+  <div class="copyblock" data-label="3 replies to start from"><button class="copy">Copy</button>Thank you! Which part are you going to try first?
+
+Ooh good question. Short answer: [one line]. Long answer is coming as its own reel this week.
+
+So glad it helped 😊 Tell me how it goes when you try it.</div>
+</article>
+
+<!-- CHECK 4 -->
+<article class="check" id="c4">
+  <div class="check-head">
+    <span class="num">4</span>
+    <h3>Your caption says what the reel is about</h3>
+    <svg viewBox="0 0 40 40" fill="none" stroke="#2A2A2A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="8" y="5" width="24" height="30" rx="4"/><line x1="13" y1="13" x2="27" y2="13" stroke="#111" stroke-width="3"/><line x1="13" y1="19" x2="27" y2="19"/><line x1="13" y1="24" x2="23" y2="24"/><line x1="13" y1="29" x2="20" y2="29"/></svg>
+  </div>
+  <p>Instagram can't ask you what your reel is about. It reads your caption. People do the same: the first line is usually all they see before "more".</p>
+  <div class="test"><span class="box"></span><div><b>Check yours</b>Cover the video with your thumb and read only the first line of the caption. Could a stranger tell what the reel is about? "Monday mood ✨" doesn't count.</div></div>
+  <div class="vs">
+    <div class="weak"><small>Weak caption</small>Weekend vibes 🍞✨<br><br>#sourdough #bakery #homemade #love #instagood</div>
+    <div class="strong"><small>Strong caption</small>How to tell your sourdough is ready to bake: the poke test 👇<br><br>Press a floured finger into the dough.<br>Springs straight back? Give it more time.<br>Springs back slowly and leaves a small dent? Bake it.<br>Dent stays and the dough sighs? It's gone too far.<br><br>Fresh loaves every Saturday in Indiranagar, Bangalore. DM to order.</div>
+  </div>
+  <div class="fix"><b>The fix</b>
+    <ul class="tidy">
+      <li><b>Line 1 = the topic in plain words.</b> The words someone would use to describe the reel to a friend.</li>
+      <li><b>Then the useful part.</b> One short thought per line, so it reads well on a phone.</li>
+      <li><b>Then who you are and where.</b> Your service, your city, what to do next.</li>
+    </ul>
+    <p>Write it so it would still make sense if the video didn't load.</p>
+  </div>
+  <div class="copyblock" data-label="Caption template"><button class="copy">Copy</button>How to [result] ([the method in a few words]) 👇
+
+[Step or point 1, one line]
+[Step or point 2, one line]
+[Step or point 3, one line]
+
+[What you do] in [your city]. [What to do next: DM / comment / link].</div>
+</article>
+
+<!-- CHECK 5 -->
+<article class="check" id="c5">
+  <div class="check-head">
+    <span class="num">5</span>
+    <h3>Words people search for</h3>
+    <svg viewBox="0 0 40 40" fill="none" stroke="#2A2A2A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="17" cy="17" r="10"/><line x1="25" y1="25" x2="34" y2="34" stroke-width="3"/></svg>
+  </div>
+  <p>People aren't the only ones reading your caption. Your reel can show up in Google now, and your caption is where you tell it what the reel is about.</p>
+  <div class="fact"><b>The fact:</b> since 10 July 2025, Instagram lets Google and other search engines show public photos and reels from professional accounts (creator or business) whose owners are 18 or over. The setting is called "Allow public photos and videos to appear in search engine results", and it's on by default for those accounts. Personal accounts and private accounts aren't included.</div>
+  <div class="test"><span class="box"></span><div><b>Check yours</b>Two things. First: is your account public and set as a creator or business account? Second: in Settings, search for "search engine" and make sure that setting is on. Then read your last caption. Is the exact phrase a customer would type into Google anywhere in it?</div></div>
+  <div class="vs">
+    <div class="weak"><small>Nobody searches this</small>"Obsessed with how this turned out 😍"</div>
+    <div class="strong"><small>Somebody searches this</small>"Small kitchen makeover in one weekend: open shelves, new tiles, same cabinets. Interior designer in Pune."</div>
+  </div>
+  <div class="fix"><b>The fix</b>
+    <p>Before you write the caption, type your topic into Google and look at the suggestions it gives you as you type. Those are the words people use. Then put these in your caption, in normal sentences:</p>
+    <ul class="tidy">
+      <li><b>The "how to" phrase.</b> "How to price a logo design", "how to proof sourdough".</li>
+      <li><b>What you are.</b> Your service in the words a customer uses: "wedding photographer", not "visual storyteller".</li>
+      <li><b>Where you are,</b> if you work locally: city and area.</li>
+    </ul>
+    <p>Write it like an answer, not a pile of keywords. A stuffed caption reads badly to people, and people are still the ones who follow you.</p>
+  </div>
+</article>
+
+<h2 class="ghost-line" id="audit"><small>Part 2 · the self-audit</small>Check your last 3 reels</h2>
+<p>Tap a box to mark it: once for ✓, twice for ✗, three times to clear. Do it for your last 3 reels. Then copy it into your notes so you can redo it next month.</p>
+
+<table class="audit" aria-label="Self-audit table">
+  <thead><tr><th>Check</th><th class="r">Reel 1</th><th class="r">Reel 2</th><th class="r">Reel 3</th></tr></thead>
+  <tbody>
+    <tr><td><b>1 · First 2 seconds</b><span>A stranger knows what they'll get by 0:02</span></td><td class="cell"><button class="tick" aria-label="Check 1, reel 1"></button></td><td class="cell"><button class="tick" aria-label="Check 1, reel 2"></button></td><td class="cell"><button class="tick" aria-label="Check 1, reel 3"></button></td></tr>
+    <tr><td><b>2 · One idea</b><span>"This reel shows you how to…" with no "and"</span></td><td class="cell"><button class="tick" aria-label="Check 2, reel 1"></button></td><td class="cell"><button class="tick" aria-label="Check 2, reel 2"></button></td><td class="cell"><button class="tick" aria-label="Check 2, reel 3"></button></td></tr>
+    <tr><td><b>3 · Same-day replies</b><span>No real comment left over a day</span></td><td class="cell"><button class="tick" aria-label="Check 3, reel 1"></button></td><td class="cell"><button class="tick" aria-label="Check 3, reel 2"></button></td><td class="cell"><button class="tick" aria-label="Check 3, reel 3"></button></td></tr>
+    <tr><td><b>4 · Caption says it</b><span>Line 1 names the topic in plain words</span></td><td class="cell"><button class="tick" aria-label="Check 4, reel 1"></button></td><td class="cell"><button class="tick" aria-label="Check 4, reel 2"></button></td><td class="cell"><button class="tick" aria-label="Check 4, reel 3"></button></td></tr>
+    <tr><td><b>5 · Search words</b><span>Public pro account, setting on, the phrase a customer types is in the caption</span></td><td class="cell"><button class="tick" aria-label="Check 5, reel 1"></button></td><td class="cell"><button class="tick" aria-label="Check 5, reel 2"></button></td><td class="cell"><button class="tick" aria-label="Check 5, reel 3"></button></td></tr>
+  </tbody>
+</table>
+<div class="score">
+  <p id="score">Your score: 0 / 15</p>
+  <button class="btn-line" id="copyAudit">Copy my table</button>
+</div>
+<p class="muted" style="font-size:15px">Missed a few? That's normal. Start with the row that has the most ✗. If one check misses on all three reels, that's the habit to fix first.</p>
+
+<h2 class="ghost-line"><small>Part 3 · free starter</small>The paper wireframe look</h2>
+<p>A lot of you asked about the edit itself: the white paper, the line drawings, the words that go from grey to black. Here's a starter version you can make with one prompt.</p>
+<p>The idea behind it is simple. <b>When you say "look at this", show the thing.</b> Draw it as a simple line sketch on paper, and let it build while you talk.</p>
+
+<div class="recipe">
+  <div class="ing">
+    <svg viewBox="0 0 160 86" aria-hidden="true"><rect x="0" y="0" width="160" height="86" fill="#F1F0EB"/><rect x="18" y="14" width="124" height="58" rx="10" fill="#FBFBF8" stroke="#DEDDD6"/></svg>
+    <b>1 · A paper stage</b><span>Off-white, a tiny bit of grain, nothing else. It's the calm background your drawings sit on.</span>
+  </div>
+  <div class="ing">
+    <svg viewBox="0 0 160 86" fill="none" stroke="#2A2A2A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="0" y="0" width="160" height="86" fill="#F1F0EB" stroke="none"/><rect x="62" y="8" width="36" height="70" rx="8" fill="#FBFBF8"/><line x1="70" y1="54" x2="90" y2="54"/><line x1="70" y1="61" x2="84" y2="61"/><polyline points="76,24 76,38 87,31 76,24"/></svg>
+    <b>2 · A line drawing of the thing</b><span>Thin dark lines, rounded corners. A phone, a doc, a review card. It draws itself in, one part at a time.</span>
+  </div>
+  <div class="ing">
+    <svg viewBox="0 0 160 86" aria-hidden="true"><rect x="0" y="0" width="160" height="86" fill="#F1F0EB"/><text x="80" y="36" text-anchor="middle" font-family="Montserrat" font-weight="500" font-size="13" fill="#111">your first</text><text x="80" y="62" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="22" letter-spacing="-1" fill="#111">two <tspan fill="#C2C2BC">seconds.</tspan></text></svg>
+    <b>3 · Ghost-then-solid captions</b><span>The full line appears in light grey, and each word turns black as you say it. The last few words are big and heavy.</span>
+  </div>
+  <div class="ing">
+    <svg viewBox="0 0 160 86" aria-hidden="true"><rect x="0" y="0" width="160" height="86" fill="#F1F0EB"/><rect x="40" y="44" width="80" height="12" fill="#EEF700"/><text x="80" y="54" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="22" letter-spacing="-1" fill="#111">reason.</text></svg>
+    <b>4 · One accent colour</b><span>Everything is black and white except one colour, used like a highlighter on the most important word.</span>
+  </div>
+</div>
+
+<h4>What to draw for what you say</h4>
+<div class="saydraw">
+  <div><p><small>You say</small>"Look at your first two seconds"</p><p><small>You draw</small>A phone with a reel on it and a small "0:02" tag</p></div>
+  <div><p><small>You say</small>"It reads your caption"</p><p><small>You draw</small>A doc whose lines light up from top to bottom</p></div>
+  <div><p><small>You say</small>"Your last reply was a month ago"</p><p><small>You draw</small>A comment card with a small calendar badge</p></div>
+  <div><p><small>You say</small>"It doesn't get shown to anyone"</p><p><small>You draw</small>Three search results with empty, dashed slots</p></div>
+</div>
+
+<h4>Here's roughly what the prompt makes</h4>
+<div class="demo" id="demo" aria-label="Animated example: a phone line drawing builds on paper while a caption turns from grey to black">
+  <svg class="draw" viewBox="0 0 180 330" fill="none" stroke="#2A2A2A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="6" width="168" height="318" rx="26" fill="#FBFBF8" pathLength="1" style="--d:0"/>
+    <line x1="70" y1="22" x2="110" y2="22" pathLength="1" style="--d:1"/>
+    <rect x="22" y="42" width="136" height="168" rx="12" pathLength="1" style="--d:2"/>
+    <polyline points="80,108 80,144 110,126 80,108" pathLength="1" style="--d:3"/>
+    <rect class="fill" x="30" y="50" width="34" height="16" rx="8" fill="#EEF700" stroke="#2A2A2A" stroke-width="1.6" style="--d:4"/>
+    <line x1="22" y1="228" x2="140" y2="228" pathLength="1" style="--d:5"/>
+    <line x1="22" y1="246" x2="118" y2="246" pathLength="1" style="--d:6"/>
+  </svg>
+  <div class="cap">
+    <div class="lead"><span class="w">Look</span> <span class="w">at</span> <span class="w">your</span></div>
+    <div class="pay"><span class="w">first</span> <span class="w">two</span> <span class="w hl2">seconds.</span></div>
+  </div>
+  <button class="btn-line replay" id="replay">Replay</button>
+</div>
+<p class="demo-cap">A live mock-up on this page, not a frame from my reel.</p>
+
+<h4>The starter prompt</h4>
+<p>Paste this into Claude (or any AI that can write code). Fill in the brackets first. You'll get one HTML file you open in your browser, screen-record, and drop between your talking clips.</p>
+<div class="copyblock dark" data-label="Starter prompt"><button class="copy">Copy</button>Make me one vertical video scene, 1080 x 1920, as a single HTML file I can open in my browser. No libraries.
+
+THE LOOK
+- Background: off-white paper, #F1F0EB, with a very faint paper grain. Nothing else on it.
+- In the top half, draw [THE THING I'M TALKING ABOUT, e.g. a phone showing a reel with a play button and two caption lines] as a simple line drawing: thin dark lines (#2A2A2A, about 3px), rounded corners, a white fill. It should look like a clean wireframe sketch, not an illustration.
+- Draw it in one part at a time, about half a second apart, as if a pen is drawing it.
+
+THE CAPTION
+- Under the drawing, centred, show this line: "[MY LINE, e.g. Look at your first two seconds.]"
+- Put the first few words small and regular on top, and the last two or three words big and heavy underneath.
+- Show the whole line first in light grey (#C2C2BC). Then turn each word solid black (#111) one by one, at the pace I'd say it out loud.
+- Font: Montserrat, tight letter spacing. Everything straight and level, nothing tilted, no italics.
+
+ONE ACCENT COLOUR
+- Use [MY ACCENT COLOUR, e.g. lemon yellow #EEF700] once only: as a highlighter stroke that sweeps in behind the last word when it turns black.
+
+TIMING
+- About 4 seconds in total. Add a small Replay button in the corner that I can hide with the H key before I screen-record.</div>
+<h4>Make it yours</h4>
+<ul class="tidy">
+  <li><b>Swap the object.</b> Phone, doc, review card, calendar, search results. Pick whatever you're telling people to look at.</li>
+  <li><b>Swap the colour.</b> Use your brand colour as the one accent. Keep everything else black and white.</li>
+  <li><b>Use it only on "look at this" lines.</b> Claims, stories and advice stay on your face. Paper is for the moments people need to see something.</li>
+  <li><b>Ask for changes in plain words.</b> "Make the lines thinner", "slower words", "draw the stars on the review card too". Keep the one-colour rule.</li>
+</ul>
+
+<div class="note-wrap">
+  <div class="note">
+    <p>One last thing before you go 💛</p>
+    <p>This starter gets you the look, but it won't get you the exact edit from my reel. That one took a lot more: cutting me out of the background, timing every word to my voice, and going over it frame by frame until it felt right.</p>
+    <p>I've built all of that into Hop, my AI video editor. You film, it edits, you approve. It opens soon, and the waitlist gets in first.</p>
+    <p class="sign">Love,<br>Vibha</p>
+    <a class="quiet" href="https://hopstudio.app/waitlist">Join the Hop waitlist →</a>
+  </div>
+</div>
+
+<footer>
+  <p>Made by <a href="https://www.instagram.com/vibha.in.progress/">@vibha.in.progress</a>. If this helped, send it to a friend who posts reels.</p>
+  <p><b>Licence:</b> free to read and to use on your own reels. Not for resale: please don't sell it, repackage it, or put it in a course, template pack or product. Full terms in the <a href="https://github.com/Vibha-Ramprakash/reels-checklist-guide/blob/main/LICENSE">LICENSE</a>. Instagram, Google and Claude are named because this guide is about them; it isn't affiliated with any of them.</p>
+</footer>
+
+</div>
+<script>
+  // ghost-then-solid headings
+  const ghostLines = document.querySelectorAll('.ghost-line');
+  ghostLines.forEach(el => {
+    const walk = n => { [...n.childNodes].forEach(c => {
+      if (c.nodeType === 3 && c.textContent.trim()) {
+        const f = document.createDocumentFragment();
+        c.textContent.split(/(\s+)/).forEach(p => { if (!p) return; if (/^\s+$/.test(p)) f.appendChild(document.createTextNode(p)); else { const s = document.createElement('span'); s.className = 'w'; s.textContent = p; f.appendChild(s); } });
+        c.replaceWith(f);
+      } else if (c.nodeType === 1 && c.tagName !== 'SMALL') walk(c);
+    }); };
+    walk(el);
+    el.querySelectorAll('.w').forEach((w, i) => w.style.transitionDelay = (i * 0.11) + 's');
+  });
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add(e.target.classList.contains('draw') ? 'go' : 'on'); io.unobserve(e.target); } }), { threshold: .4 }) : null;
+  ghostLines.forEach(el => io && !reduce ? io.observe(el) : el.classList.add('on'));
+  document.querySelectorAll('header .draw').forEach(el => io && !reduce ? io.observe(el) : el.classList.add('go'));
+
+  // demo scene
+  const demo = document.getElementById('demo'), dsvg = demo.querySelector('svg'), dws = demo.querySelectorAll('.w');
+  let timers = [];
+  function playDemo() {
+    timers.forEach(clearTimeout); timers = [];
+    dsvg.classList.remove('go'); dws.forEach(w => w.classList.remove('on'));
+    void dsvg.getBoundingClientRect();
+    dsvg.classList.add('go');
+    [1500, 1750, 1950, 2250, 2550, 2900].forEach((t, i) => timers.push(setTimeout(() => dws[i].classList.add('on'), reduce ? 0 : t)));
+  }
+  document.getElementById('replay').addEventListener('click', playDemo);
+  if (io && !reduce) { new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { playDemo(); o.disconnect(); } }), { threshold: .5 }).observe(demo); } else playDemo();
+
+  // copy buttons
+  document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
+    const t = b.parentNode.cloneNode(true); t.querySelector('.copy').remove(); const text = t.textContent.trim();
+    try { await navigator.clipboard.writeText(text); b.textContent = 'Copied'; } catch (e) { const r = document.createRange(); r.selectNodeContents(b.parentNode); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Select + copy'; }
+    setTimeout(() => b.textContent = 'Copy', 1600);
+  }));
+
+  // self-audit
+  const ticks = [...document.querySelectorAll('.tick')], scoreEl = document.getElementById('score');
+  const order = ['', 'yes', 'no'], mark = { '': '', yes: '✓', no: '✗' };
+  ticks.forEach(t => t.addEventListener('click', () => {
+    const v = order[(order.indexOf(t.dataset.v || '') + 1) % 3];
+    t.dataset.v = v; t.textContent = mark[v];
+    scoreEl.textContent = 'Your score: ' + ticks.filter(x => x.dataset.v === 'yes').length + ' / 15';
+  }));
+  document.getElementById('copyAudit').addEventListener('click', async e => {
+    const rows = [...document.querySelectorAll('.audit tbody tr')].map(tr => {
+      const name = tr.querySelector('td b').textContent;
+      const cells = [...tr.querySelectorAll('.tick')].map(t => mark[t.dataset.v || ''] || '_');
+      return name + ':  ' + cells.join('  ');
+    });
+    const text = 'MY REELS CHECKLIST (' + new Date().toLocaleDateString() + ')\nReel 1 / Reel 2 / Reel 3\n\n' + rows.join('\n') + '\n\n' + scoreEl.textContent + '\nFrom the reels checklist by @vibha.in.progress';
+    const b = e.currentTarget;
+    try { await navigator.clipboard.writeText(text); b.textContent = 'Copied'; } catch (err) { b.textContent = 'Copy failed, screenshot it'; }
+    setTimeout(() => b.textContent = 'Copy my table', 1800);
+  });
+</script>
+</body>
+</html>
